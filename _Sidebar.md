@@ -1,1 +1,1 @@
-Discord: https://u.quantumsoul.xyz/spanner
+[Discord](http://u.quantumsoul.xyz/spanner)
