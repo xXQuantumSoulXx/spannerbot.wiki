@@ -3,7 +3,7 @@
 
 The installation guide covers all concepts on installing the bot.
 
-If you have a VPS, dedicated server or almost with shell access, this is for you
+If you have a VPS, dedicated server or almost anything with shell access, this is for you
 We recommend running spanner as its standalone user. However, your user account or a root user account is still good enough.
 
 ## Platforms
